@@ -1,1 +1,1 @@
-![Adminpanel](file:///C:/Users/franz/OneDrive%20-%20stud.fh-rosenheim.de/Uni/7.Semester/IP/Wireframes/Adminpanel_Gerichthinzuf%C3%BCgen.png)
+![Adminpanel]()
